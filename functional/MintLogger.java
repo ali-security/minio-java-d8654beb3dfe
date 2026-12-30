@@ -74,7 +74,7 @@ public class MintLogger {
 
     try {
       return new ObjectMapper()
-          .setSerializationInclusion(Include.NON_NULL)
+          .setDefaultPropertyInclusion(Include.NON_NULL)
           .writeValueAsString(this);
     } catch (JsonProcessingException e) {
       e.printStackTrace();
